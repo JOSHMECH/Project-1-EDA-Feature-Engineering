@@ -1,0 +1,308 @@
+{
+  "shape_raw": [
+    1200,
+    14
+  ],
+  "columns": [
+    "OrderID",
+    "Date",
+    "CustomerID",
+    "Product",
+    "Quantity",
+    "UnitPrice",
+    "ShippingAddress",
+    "PaymentMethod",
+    "OrderStatus",
+    "TrackingNumber",
+    "ItemsInCart",
+    "CouponCode",
+    "ReferralSource",
+    "TotalPrice"
+  ],
+  "dtypes_raw": {
+    "OrderID": "str",
+    "Date": "datetime64[us]",
+    "CustomerID": "str",
+    "Product": "str",
+    "Quantity": "int64",
+    "UnitPrice": "float64",
+    "ShippingAddress": "str",
+    "PaymentMethod": "str",
+    "OrderStatus": "str",
+    "TrackingNumber": "str",
+    "ItemsInCart": "int64",
+    "CouponCode": "str",
+    "ReferralSource": "str",
+    "TotalPrice": "float64"
+  },
+  "describe_numeric": {
+    "Quantity": {
+      "count": 1200.0,
+      "mean": 2.95,
+      "std": 1.41,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 5.0
+    },
+    "UnitPrice": {
+      "count": 1200.0,
+      "mean": 356.41,
+      "std": 197.18,
+      "min": 11.39,
+      "25%": 186.06,
+      "50%": 364.21,
+      "75%": 521.57,
+      "max": 699.93
+    },
+    "ItemsInCart": {
+      "count": 1200.0,
+      "mean": 5.48,
+      "std": 2.28,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 5.0,
+      "75%": 7.0,
+      "max": 10.0
+    },
+    "TotalPrice": {
+      "count": 1200.0,
+      "mean": 1053.97,
+      "std": 819.86,
+      "min": 11.39,
+      "25%": 410.52,
+      "50%": 823.62,
+      "75%": 1578.48,
+      "max": 3456.4
+    }
+  },
+  "quality_report_raw": {
+    "shape": [
+      1200,
+      14
+    ],
+    "missing_per_column": {
+      "OrderID": 0,
+      "Date": 0,
+      "CustomerID": 0,
+      "Product": 0,
+      "Quantity": 0,
+      "UnitPrice": 0,
+      "ShippingAddress": 0,
+      "PaymentMethod": 0,
+      "OrderStatus": 0,
+      "TrackingNumber": 0,
+      "ItemsInCart": 0,
+      "CouponCode": 309,
+      "ReferralSource": 0,
+      "TotalPrice": 0
+    },
+    "total_missing_cells": 309,
+    "duplicate_rows": 0,
+    "dtypes": {
+      "OrderID": "str",
+      "Date": "datetime64[us]",
+      "CustomerID": "str",
+      "Product": "str",
+      "Quantity": "int64",
+      "UnitPrice": "float64",
+      "ShippingAddress": "str",
+      "PaymentMethod": "str",
+      "OrderStatus": "str",
+      "TrackingNumber": "str",
+      "ItemsInCart": "int64",
+      "CouponCode": "str",
+      "ReferralSource": "str",
+      "TotalPrice": "float64"
+    },
+    "duplicate_order_ids": 0
+  },
+  "imputation_decisions": {
+    "Quantity": {
+      "missing_fraction": 0.0,
+      "skew": 0.027922314016614352,
+      "chosen_strategy": "none_needed"
+    },
+    "UnitPrice": {
+      "missing_fraction": 0.0,
+      "skew": -0.026511641121850952,
+      "chosen_strategy": "none_needed"
+    },
+    "ItemsInCart": {
+      "missing_fraction": 0.0,
+      "skew": 0.0008767998521406929,
+      "chosen_strategy": "none_needed"
+    },
+    "TotalPrice": {
+      "missing_fraction": 0.0,
+      "skew": 0.8913590826809059,
+      "chosen_strategy": "none_needed"
+    }
+  },
+  "duplicates_removed_exact_rows": 0,
+  "duplicates_removed_duplicate_orderids": 0,
+  "shape_after_dedup": [
+    1200,
+    14
+  ],
+  "outlier_report": {
+    "UnitPrice": {
+      "iqr_lower_bound": -317.2,
+      "iqr_upper_bound": 1024.83,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0
+    },
+    "Quantity": {
+      "iqr_lower_bound": -1.0,
+      "iqr_upper_bound": 7.0,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0
+    },
+    "TotalPrice": {
+      "iqr_lower_bound": -1341.41,
+      "iqr_upper_bound": 3330.41,
+      "iqr_outlier_count": 8,
+      "zscore_outlier_count": 0
+    },
+    "ItemsInCart": {
+      "iqr_lower_bound": -0.5,
+      "iqr_upper_bound": 11.5,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0
+    }
+  },
+  "winsorized_columns": [
+    "UnitPrice",
+    "TotalPrice"
+  ],
+  "engineered_features": [
+    "AvgPricePerItem",
+    "LargeOrderIndicator",
+    "WeekendOrderIndicator",
+    "CouponUsedIndicator",
+    "HighValueOrderIndicator"
+  ],
+  "engineered_feature_stats": {
+    "AvgPricePerItem": {
+      "count": 1200.0,
+      "mean": 207.677,
+      "std": 154.144,
+      "min": 1.9,
+      "25%": 83.05,
+      "50%": 172.68,
+      "75%": 301.198,
+      "max": 697.93
+    },
+    "LargeOrderIndicator": {
+      "count": 1200.0,
+      "mean": 0.39,
+      "std": 0.488,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "WeekendOrderIndicator": {
+      "count": 1200.0,
+      "mean": 0.298,
+      "std": 0.458,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "CouponUsedIndicator": {
+      "count": 1200.0,
+      "mean": 0.742,
+      "std": 0.437,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "HighValueOrderIndicator": {
+      "count": 1200.0,
+      "mean": 0.25,
+      "std": 0.433,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.25,
+      "max": 1.0
+    }
+  },
+  "final_quality_report": {
+    "shape": [
+      1200,
+      19
+    ],
+    "missing_per_column": {
+      "OrderID": 0,
+      "Date": 0,
+      "CustomerID": 0,
+      "Product": 0,
+      "Quantity": 0,
+      "UnitPrice": 0,
+      "ShippingAddress": 0,
+      "PaymentMethod": 0,
+      "OrderStatus": 0,
+      "TrackingNumber": 0,
+      "ItemsInCart": 0,
+      "CouponCode": 309,
+      "ReferralSource": 0,
+      "TotalPrice": 0,
+      "AvgPricePerItem": 0,
+      "LargeOrderIndicator": 0,
+      "WeekendOrderIndicator": 0,
+      "CouponUsedIndicator": 0,
+      "HighValueOrderIndicator": 0
+    },
+    "total_missing_cells": 309,
+    "duplicate_rows": 0,
+    "dtypes": {
+      "OrderID": "str",
+      "Date": "datetime64[us]",
+      "CustomerID": "str",
+      "Product": "str",
+      "Quantity": "int64",
+      "UnitPrice": "float64",
+      "ShippingAddress": "str",
+      "PaymentMethod": "str",
+      "OrderStatus": "str",
+      "TrackingNumber": "str",
+      "ItemsInCart": "int64",
+      "CouponCode": "str",
+      "ReferralSource": "str",
+      "TotalPrice": "float64",
+      "AvgPricePerItem": "float64",
+      "LargeOrderIndicator": "int64",
+      "WeekendOrderIndicator": "int64",
+      "CouponUsedIndicator": "int64",
+      "HighValueOrderIndicator": "int64"
+    },
+    "duplicate_order_ids": 0
+  },
+  "processed_path": "/home/claude/DecodeLabs_Data_Science/Project_1_EDA_Feature_Engineering/data/processed/clean_dataset.csv",
+  "shape_final": [
+    1200,
+    19
+  ],
+  "final_insights": {
+    "top_product_by_revenue": "Printer",
+    "top_referral_source_by_revenue": "Instagram",
+    "weekend_vs_weekday_avg_order_value": {
+      "weekend": 1024.4,
+      "weekday": 1066.08
+    },
+    "coupon_vs_no_coupon_avg_order_value": {
+      "coupon_used": 1057.33,
+      "no_coupon": 1043.0
+    },
+    "cancellation_rate_pct": 20.83,
+    "return_rate_pct": 20.58
+  }
+}
