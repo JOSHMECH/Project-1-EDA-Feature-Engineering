@@ -20,11 +20,16 @@ directly from the supplied `Dataset_for_Data_Analytics.pdf`. Columns: `OrderID`,
 `TotalPrice`.
 
 ## Technologies Used
-Python, pandas, NumPy, matplotlib, seaborn, scipy, scikit-learn (KNNImputer), Jupyter.
+Python, pandas, NumPy, matplotlib, seaborn, scipy, scikit-learn (KNNImputer), Jupyter, HTML5, Vanilla CSS, JavaScript.
+
+## Interactive Case Study Web Showcase
+Open `index.html` in any modern web browser or serve it directly to view the full interactive case study landing page linked with the author's portfolio at [joshfolio.cv](https://joshfolio.cv).
+
 
 ## Project Structure
 ```
 Project_1_EDA_Feature_Engineering/
+├── index.html                         # standalone interactive case study landing page
 ├── data/
 │   ├── raw/ecommerce_orders_raw.csv       # untouched original data
 │   └── processed/clean_dataset.csv        # cleaned + feature-engineered output
